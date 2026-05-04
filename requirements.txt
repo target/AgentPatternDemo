@@ -1,0 +1,4 @@
+autoflake==2.3.3
+black==26.5.1
+google-adk==2.6.2
+flake8==7.3.0
