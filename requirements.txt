@@ -1,4 +1,4 @@
 autoflake==2.3.3
 black==26.10.1
-google-adk==2.6.2
+google-adk==2.16.1
 flake8==7.3.0
