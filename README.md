@@ -2,22 +2,29 @@
 
 This repository documents a few essential design patterns for building autonomous, reliable, and scalable AI agents.
 
-## Project Usage Instructions
+## Setup
+
+You'll need to install pyenv and the Google ADK, and get a Gemini API key.
 
 ### Install Pyenv
 
-Instructions to install pyenv: [https://github.com/pyenv/pyenv#installation](https://github.com/pyenv/pyenv#installation)
+[Instructions to install pyenv](https://github.com/pyenv/pyenv#installation).
 
-Add the lines below to your zshrc file:
+<details markdown="1"><summary>Don't forget the part of the instructions that initializes pyenv.</summary>
 
-`eval "$(pyenv init -)"`
-`eval "$(pyenv virtualenv-init -)"`
+```shell
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+```
+
+</details>
 
 ### Get a Gemini API Key
 
-Instructions: [https://ai.google.dev/gemini-api/docs/api-key](https://ai.google.dev/gemini-api/docs/api-key)
+[Instructions](https://ai.google.dev/gemini-api/docs/api-key)
 
-Each demo folder requires a `.env` file containing your API key. Create one in every demo directory you plan to run (e.g. `react/.env`, `parallel_orchestration/.env`) that contains:
+Each demo folder requires a `.env` file containing your API key.
+Create one in every demo directory you plan to run (e.g. `react/.env`, `parallel_orchestration/.env`) that contains:
 
 ```bash
 GOOGLE_GENAI_USE_VERTEXAI=FALSE
@@ -26,9 +33,9 @@ GOOGLE_API_KEY=your-api-key-here
 
 ### Install Google ADK
 
-Get Google ADK installed on your machine. --> <https://google.github.io/adk-docs/>
+Get Google ADK installed on your machine, from <https://google.github.io/adk-docs/>
 
-### Quick Start
+## Quick Start
 
 From the project root directory (`iw25-aiagent-patterndemo`):
 
